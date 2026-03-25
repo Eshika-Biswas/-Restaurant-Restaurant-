@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DOTNet RRproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|d:\\dotnet rrproject\\dotnet project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|solutionrelative:dotnet project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\reservationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\reservationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|D:\\DOTNet RRproject\\dotnet project\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|solutionrelative:dotnet project\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\halfdayslotsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\halfdayslotsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\reservationseatsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\reservationseatsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\dotnetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\dotnetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\decorationsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\decorationsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\halfdayslotsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\halfdayslotsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\paymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\paymentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\reservationdecorationsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\reservationdecorationsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\repos\\reservationseatsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\reservationseatsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\decorationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\decorationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\service\\reservationdecorationsservicecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\service\\reservationdecorationsservicecs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\reservationseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\reservationseats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\migrations\\202510111321131_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510111321131_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|D:\\DOTNet RRproject\\dotnet project\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A6F4F36B-D6EE-46D0-B252-BEFE0CD7F8C4}|DOTNet Project\\DOTNet Project.csproj|solutionrelative:dotnet project\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\reservationdecorations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\reservationdecorations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\halfdayslots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\halfdayslots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|D:\\DOTNet RRproject\\dal\\model\\decorations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3239674-EEA4-4659-A5E3-C9A0D9866CAC}|DAL\\DAL.csproj|solutionrelative:dal\\model\\decorations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|D:\\DOTNet RRproject\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BED83A96-93E2-48C6-9D7F-1725E01B356F}|BLL\\BLL.csproj|solutionrelative:bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DOTNet Project\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "DOTNet Project\\Controllers\\ReservationController.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DOTNet Project\\Controllers\\ReservationController.cs*",
+              "RelativeToolTip": "DOTNet Project\\Controllers\\ReservationController.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAADMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:46:55.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DOTNet Project\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DOTNet Project\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DOTNet Project\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DOTNet Project\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:45:10.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservationSeatsService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationSeatsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\ReservationSeatsService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationSeatsService.cs",
+              "RelativeToolTip": "BLL\\Service\\ReservationSeatsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:45:10.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\PaymentService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\PaymentService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\PaymentService.cs",
+              "RelativeToolTip": "BLL\\Service\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:43:37.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HalfdayslotsService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\HalfdayslotsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\HalfdayslotsService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\HalfdayslotsService.cs",
+              "RelativeToolTip": "BLL\\Service\\HalfdayslotsService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:34:15.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservationRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ReservationRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ReservationRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:21:10.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DOTNETDbContext.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\DOTNETDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\DOTNETDbContext.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\DOTNETDbContext.cs",
+              "RelativeToolTip": "DAL\\DOTNETDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:37:37.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\UserContext.cs",
+              "RelativeDocumentMoniker": "DAL\\UserContext.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\UserContext.cs",
+              "RelativeToolTip": "DAL\\UserContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:18:31.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\UserService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\UserService.cs",
+              "RelativeToolTip": "BLL\\Service\\UserService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:29:06.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\ReservationService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationService.cs",
+              "RelativeToolTip": "BLL\\Service\\ReservationService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:30:37.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\User.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\User.cs",
+              "RelativeToolTip": "DAL\\Model\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:43:01.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\UserRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\UserRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserRepo.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:16:01.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DecorationsRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\DecorationsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\DecorationsRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\DecorationsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\DecorationsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:26:39.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HalfdayslotsRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\HalfdayslotsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\HalfdayslotsRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\HalfdayslotsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\HalfdayslotsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:22:49.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PaymentRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\PaymentRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\PaymentRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\PaymentRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\PaymentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:29:03.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReservationDecorationsRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationDecorationsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ReservationDecorationsRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationDecorationsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ReservationDecorationsRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:27:54.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReservationSeatsRepo.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationSeatsRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ReservationSeatsRepo.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Repos\\ReservationSeatsRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ReservationSeatsRepo.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwDIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:24:10.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\packages.config",
+              "RelativeDocumentMoniker": "DAL\\packages.config",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\packages.config",
+              "RelativeToolTip": "DAL\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-11T16:21:42.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DecorationsService.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\DecorationsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\DecorationsService.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\DecorationsService.cs",
+              "RelativeToolTip": "BLL\\Service\\DecorationsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:35:25.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReservationDecorationsServicecs.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationDecorationsServicecs.cs",
+              "RelativeDocumentMoniker": "BLL\\Service\\ReservationDecorationsServicecs.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Service\\ReservationDecorationsServicecs.cs",
+              "RelativeToolTip": "BLL\\Service\\ReservationDecorationsServicecs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T15:41:14.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservationSeats.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\ReservationSeats.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\ReservationSeats.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\ReservationSeats.cs",
+              "RelativeToolTip": "DAL\\Model\\ReservationSeats.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:46:49.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "202510111321131_InitDb.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Migrations\\202510111321131_InitDb.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510111321131_InitDb.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Migrations\\202510111321131_InitDb.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510111321131_InitDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T13:21:26.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T13:17:56.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DOTNet Project\\Web.config",
+              "RelativeDocumentMoniker": "DOTNet Project\\Web.config",
+              "ToolTip": "D:\\DOTNet RRproject\\DOTNet Project\\Web.config",
+              "RelativeToolTip": "DOTNet Project\\Web.config",
+              "ViewState": "AgIAACkAAAAAAAAAAAD4vzcAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-11T12:37:17.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\Payment.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\Payment.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\Payment.cs",
+              "RelativeToolTip": "DAL\\Model\\Payment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:53:34.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ReservationDecorations.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\ReservationDecorations.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\ReservationDecorations.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\ReservationDecorations.cs",
+              "RelativeToolTip": "DAL\\Model\\ReservationDecorations.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:52:12.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Decorations.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\Decorations.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\Decorations.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\Decorations.cs",
+              "RelativeToolTip": "DAL\\Model\\Decorations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:47:52.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Halfdayslots.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\Halfdayslots.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\Halfdayslots.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\Halfdayslots.cs",
+              "RelativeToolTip": "DAL\\Model\\Halfdayslots.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:45:40.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\DAL\\Model\\Reservation.cs",
+              "RelativeDocumentMoniker": "DAL\\Model\\Reservation.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\DAL\\Model\\Reservation.cs",
+              "RelativeToolTip": "DAL\\Model\\Reservation.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:44:26.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\DOTNet RRproject\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "BLL\\Class1.cs",
+              "ToolTip": "D:\\DOTNet RRproject\\BLL\\Class1.cs",
+              "RelativeToolTip": "BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:37:10.99Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

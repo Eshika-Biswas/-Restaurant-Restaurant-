@@ -1,0 +1,15 @@
+D:\DOTNet RRproject\BLL\bin\Debug\BLL.dll
+D:\DOTNet RRproject\BLL\bin\Debug\BLL.pdb
+D:\DOTNet RRproject\BLL\bin\Debug\DAL.dll
+D:\DOTNet RRproject\BLL\bin\Debug\DAL.pdb
+D:\DOTNet RRproject\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+D:\DOTNet RRproject\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+D:\DOTNet RRproject\BLL\obj\Debug\BLL.csproj.Up2Date
+D:\DOTNet RRproject\BLL\obj\Debug\BLL.dll
+D:\DOTNet RRproject\BLL\obj\Debug\BLL.pdb
+D:\DOTNet RRproject\BLL\bin\Debug\BLL.dll.config
+D:\DOTNet RRproject\BLL\bin\Debug\EntityFramework.dll
+D:\DOTNet RRproject\BLL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DOTNet RRproject\BLL\bin\Debug\DAL.dll.config
+D:\DOTNet RRproject\BLL\bin\Debug\EntityFramework.xml
+D:\DOTNet RRproject\BLL\bin\Debug\EntityFramework.SqlServer.xml

@@ -1,0 +1,14 @@
+D:\DOTNet RRproject\DAL\bin\Debug\DAL.dll
+D:\DOTNet RRproject\DAL\bin\Debug\DAL.pdb
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.dll
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.pdb
+D:\DOTNet RRproject\DAL\bin\Debug\DAL.dll.config
+D:\DOTNet RRproject\DAL\bin\Debug\EntityFramework.dll
+D:\DOTNet RRproject\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DOTNet RRproject\DAL\bin\Debug\EntityFramework.xml
+D:\DOTNet RRproject\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.Migrations.InitDb.resources
+D:\DOTNet RRproject\DAL\obj\Debug\DAL.csproj.GenerateResource.cache
